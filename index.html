@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test GitHub Pages</title>
+  <style>
+    :root { --bg: #0f1115; --fg: #e8eaed; --accent: #4ade80; --card: #181b21; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f6f7f9; --fg: #1a1c20; --accent: #15803d; --card: #ffffff; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      background: var(--bg); color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { background: var(--card); padding: 2rem 2.5rem; border-radius: 14px; max-width: 480px; width: 90%; text-align: center; }
+    h1 { margin-top: 0; color: var(--accent); }
+    code { background: rgba(127,127,127,.2); padding: 2px 6px; border-radius: 4px; }
+    button { background: var(--accent); color: #fff; border: 0; padding: .6rem 1.2rem; border-radius: 8px; font-size: 1rem; cursor: pointer; }
+    #time { margin-top: 1rem; font-size: .9rem; opacity: .8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>It works! 🎉</h1>
+    <p>Ini website dummy untuk test <strong>GitHub Pages</strong>.</p>
+    <p>Kalau kamu bisa lihat halaman ini, berarti deploy berhasil.</p>
+    <button id="btn">Klik untuk tes JavaScript</button>
+    <p id="time"></p>
+  </main>
+  <script>
+    document.getElementById('btn').addEventListener('click', function () {
+      document.getElementById('time').textContent =
+        'JavaScript jalan. Waktu sekarang: ' + new Date().toLocaleString('id-ID');
+    });
+  </script>
+</body>
+</html>
